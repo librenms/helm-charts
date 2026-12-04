@@ -3,6 +3,30 @@ entries:
   librenms:
   - apiVersion: v2
     appVersion: 26.11.0
+    created: "2026-12-04T19:16:13.745271707Z"
+    dependencies:
+    - condition: redis.enabled
+      name: redis
+      repository: https://repo.helmforge.dev
+      version: 3.2.2
+    - condition: mysql.enabled
+      name: mysql
+      repository: https://repo.helmforge.dev
+      version: ~3.0.0
+    description: LibreNMS is an autodiscovering PHP/MySQL-based network monitoring
+      system.
+    digest: 59edd903456f2a6411b88608d9a6fd204859764db840b0b3c6eeb1be4b516023
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - name: jacobw
+      url: https://github.com/jacobw
+    name: librenms
+    type: application
+    urls:
+    - https://github.com/librenms/helm-charts/releases/download/librenms-10.5.1/librenms-10.5.1.tgz
+    version: 10.5.1
+  - apiVersion: v2
+    appVersion: 26.11.0
     created: "2026-11-18T07:32:38.588994429Z"
     dependencies:
     - condition: redis.enabled
@@ -1493,4 +1517,4 @@ entries:
     urls:
     - https://github.com/librenms/helm-charts/releases/download/librenms-3.8.0/librenms-3.8.0.tgz
     version: 3.8.0
-generated: "2026-11-18T07:32:38.589214734Z"
+generated: "2026-12-04T19:16:13.745358306Z"
