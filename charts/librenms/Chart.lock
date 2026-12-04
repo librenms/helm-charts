@@ -4,6 +4,6 @@ dependencies:
   version: 3.2.2
 - name: mysql
   repository: https://repo.helmforge.dev
-  version: 2.4.2
-digest: sha256:507ddbcb2b29c4993dd4036995e191b0d435198cd4f5491e78e8c826253989b8
-generated: "2026-11-24T00:09:43.325462828Z"
+  version: 3.0.0
+digest: sha256:e407824ea785b39229393389371995defa8a775a7db51aac4bda334f27c8d1ed
+generated: "2026-12-04T18:21:40.59008045Z"
