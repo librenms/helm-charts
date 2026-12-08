@@ -709,7 +709,7 @@ Kubernetes: `>=1.26.0-0`
 | Repository | Name | Version |
 |------------|------|---------|
 | https://repo.helmforge.dev | mysql | 3.0.0 |
-| https://repo.helmforge.dev | redis | 3.2.2 |
+| https://repo.helmforge.dev | redis | 4.0.0 |
 
 ## Maintainers
 
