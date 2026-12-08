@@ -1,9 +1,9 @@
 dependencies:
 - name: redis
   repository: https://repo.helmforge.dev
-  version: 3.2.2
+  version: 4.0.0
 - name: mysql
   repository: https://repo.helmforge.dev
   version: 3.0.0
-digest: sha256:a6e4fb66d21c2ca49a6828e2351d60b6a2fbca33b7696355bc554c90ef31cd22
-generated: "2026-12-05T15:25:06.652992786+13:00"
+digest: sha256:d807834ed226f8976904da13e8475d79d7c7b94c631d7983652b31bd253bb5d4
+generated: "2026-12-08T20:41:00.23534206Z"
