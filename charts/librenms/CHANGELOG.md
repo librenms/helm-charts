@@ -1,5 +1,12 @@
 # Changelog
 
+## [10.5.2](https://github.com/librenms/helm-charts/compare/librenms-10.5.1...librenms-10.5.2) (2026-12-10)
+
+
+### Dependencies
+
+* update helm release redis to v4 ([#339](https://github.com/librenms/helm-charts/issues/339)) ([4c6653a](https://github.com/librenms/helm-charts/commit/4c6653a12d1a79651eb5b2f3d971ed00510cbad8))
+
 ## [10.5.1](https://github.com/librenms/helm-charts/compare/librenms-10.5.0...librenms-10.5.1) (2026-12-04)
 
 
