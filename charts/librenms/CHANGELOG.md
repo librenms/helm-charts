@@ -1,5 +1,12 @@
 # Changelog
 
+## [10.6.1](https://github.com/librenms/helm-charts/compare/librenms-10.6.0...librenms-10.6.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* update librenms/librenms docker tag to v26.12.2 ([#347](https://github.com/librenms/helm-charts/issues/347)) ([8b61834](https://github.com/librenms/helm-charts/commit/8b618341ec7b29c1b649cfe451c786b7e65ec6c9))
+
 ## [10.6.0](https://github.com/librenms/helm-charts/compare/librenms-10.5.1...librenms-10.6.0) (2026-12-15)
 
 
